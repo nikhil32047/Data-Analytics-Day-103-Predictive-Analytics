@@ -1,0 +1,71 @@
+ Machine Learning for Data Analysts
+
+🔹 Lesson 1: Introduction to Predictive Modeling
+========================================================
+Summary:
+Predictive analytics uses historical data to forecast future outcomes.
+Algorithms: Linear Regression, Decision Trees, Random Forests
+Goal: find patterns → predict future trends
+Needs: clean, structured, labeled data
+
+Example:
+Predicting monthly sales using past sales data and marketing spend.
+
+Video: Predictive Analytics Explained – 12 mins
+
+
+🔹 Lesson 2: Linear Regression
+======================================
+Summary:
+Linear Regression predicts a continuous variable (e.g., price, revenue).
+Formula: y = mx + c
+Measures fit using R² score
+Used for trend prediction and forecasting
+
+Example:
+Predicting house prices based on area, rooms, and location.
+
+Video: Linear Regression in Python (Scikit-learn) – 15 mins
+
+
+🔹 Lesson 3: Classification Basics
+==============================================
+Summary:
+Classification predicts categories (e.g., Yes/No, Spam/Not Spam).
+Algorithms: Logistic Regression, Decision Trees, Random Forest
+Metrics: Accuracy, Precision, Recall, F1 Score
+
+Example:
+Predicting whether a customer will churn or not based on usage data.
+
+Video: Classification Explained with Examples – 14 mins
+
+
+🔹 Lesson 4: Model Evaluation
+==========================================
+Summary:
+Evaluate how well your model performs.
+Split data → Train (80%) / Test (20%)
+Use Confusion Matrix, ROC Curve, Cross-Validation
+Prevent overfitting by tuning hyperparameters
+
+Example:
+If a churn model gives 92% accuracy, check if it’s balanced using precision-recall scores.
+
+Video: Model Evaluation Metrics – 16 mins
+
+
+🔹 Lesson 5: Case Study – Predicting Customer Churn
+========================================================
+Summary:
+Clean telecom data
+Perform EDA & feature engineering
+Apply logistic regression
+Evaluate with confusion matrix
+Recommend retention strategy
+
+Example:
+Telecom firm reduced churn by 18% after identifying high-risk users through predictive modeling.
+
+Video: Customer Churn Prediction in Python (Case Study) – 20 mins
+
